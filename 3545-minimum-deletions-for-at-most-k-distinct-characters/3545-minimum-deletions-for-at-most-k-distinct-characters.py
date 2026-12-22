@@ -7,8 +7,7 @@ class Solution:
             al.add(i)
 
         n = len(al)
-        if n <= k:
-            return 0
+       
         removed = 0
         for _,v in sorted_desc:
             if n <= k:
